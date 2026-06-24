@@ -4,8 +4,8 @@ Notebooks de ejercicios y código de práctica para el curso de 20 horas
 *Análisis Estadístico Inferencial con Python* (5 sesiones de 4 horas).
 
 Este repositorio contiene **únicamente el código de práctica** extraído de
-las diapositivas Beamer de cada sesión. Para la teoría completa (definiciones,
-fórmulas, marcos conceptuales), consulta los archivos `.tex` / `.pdf` de cada
+las diapositivas de cada sesión. Para la teoría completa (definiciones,
+fórmulas, marcos conceptuales), consulta los archivos `.pdf` de cada
 sesión que se entregan por separado.
 
 ## Estructura
