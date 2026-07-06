@@ -1,12 +1,20 @@
 # Análisis Estadístico Inferencial con Python
 
-Notebooks de ejercicios y código de práctica para el curso de 20 horas
-*Análisis Estadístico Inferencial con Python* (5 sesiones de 4 horas).
-
-Este repositorio contiene **únicamente el código de práctica** extraído de
-las diapositivas de cada sesión. Para la teoría completa (definiciones,
+Este repositorio contiene el código de práctica extraído de
+las diapositivas de cada sesión. Para la teoría completa vista en clase (definiciones,
 fórmulas, marcos conceptuales), consulta los archivos `.pdf` de cada
-sesión que se entregan por separado.
+sesión que se encuentran en la carpeta "Diapositivas".
+
+Recuerden que las diapositivas están basadas en los textos:
+
+  (1) Hogg, R. V., Tanis, E. A., y Zimmerman, D. L. (2015). Probability and statistical inference (9.ª ed.). Pearson.
+  
+  (2) Casella, G., y Berger, R. L. (2002). Statistical inference (2.ª ed.). Duxbury.
+  
+  (3) Wasserman, L. (2004). All of statistics: A concise course in statistical inference. Springer
+
+Y las cuales son un compendio *bastante* reducido, por lo cual aconsejo que se refiera a las fuentes originales para una consulta más completa.
+
 
 ## Estructura
 
